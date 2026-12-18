@@ -1,0 +1,41 @@
+{
+    "name": "kalel1500/laravel-rich-text",
+    "description": "Profile-based rich text HTML sanitization, blank-content validation, and safe Blade rendering for Laravel.",
+    "keywords": ["laravel", "package", "rich-text", "sanitizer", "html", "helper"],
+    "authors": [
+        {
+            "name": "Adrian Canals Csefko",
+            "email": "a.canals14@gmail.com"
+        }
+    ],
+    "license": "MPL-2.0",
+    "require": {
+        "php" : "^8.2",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0",
+        "symfony/html-sanitizer": "^7.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5",
+        "orchestra/testbench": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Thehouseofel\\RichText\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Thehouseofel\\RichText\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Thehouseofel\\RichText\\RichTextServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
